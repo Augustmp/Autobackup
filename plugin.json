@@ -1,0 +1,16 @@
+{
+    "id": "autobackup-v1",
+    "name": "AutoBackup V1",
+    "author": "FrostProof Hosting",
+    "version": "1.0.0",
+    "description": "Scheduled Pelican server backups with provider controls and per-server schedules.",
+    "category": "plugin",
+    "namespace": "FrostProof\\AutoBackupV1",
+    "class": "AutoBackupV1Plugin",
+    "panels": [
+        "admin",
+        "server"
+    ],
+    "panel_version": "1.0.0-rc.4",
+    "api_version": 1
+}
