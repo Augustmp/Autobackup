@@ -1,17 +1,17 @@
 {
-    "id": "autobackup-v1",
-    "name": "AutoBackup V1",
-    "author": "FrostProof Hosting",
-    "version": "1.0.0",
-    "description": "Scheduled Pelican server backups with provider controls and per-server schedules.",
-    "category": "plugin",
-    "namespace": "FrostProof\\AutoBackupV1",
-    "class": "AutoBackupV1Plugin",
-    "panels": [
-        "admin",
-        "server"
-    ],
-    "panel_version": "1.0.0-rc.4",
-    "api_version": 1
-    "update_url": "https://hub.pelican.dev/plugins/autobackup-v1/update.json"
+  "id": "autobackup-v1",
+  "name": "AutoBackup V1",
+  "author": "FrostProof Hosting",
+  "version": "1.0.0",
+  "description": "Automated server backup scheduling and management for Pelican Panel.",
+  "category": "plugin",
+  "namespace": "FrostProof\\AutoBackupV1",
+  "class": "AutoBackupV1Plugin",
+  "panels": [
+    "admin",
+    "server"
+  ],
+  "panel_version": "1.0.0-rc.4",
+  "api_version": 1,
+  "update_url": "https://hub.pelican.dev/plugins/autobackup-v1/update.json"
 }
