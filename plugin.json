@@ -10,6 +10,7 @@
     "panels": [
         "admin",
         "server"
+        "update_url": "https://hub.pelican.dev/plugins/autobackup-v1/update.json"
     ],
     "panel_version": "1.0.0-rc.4",
     "api_version": 1
